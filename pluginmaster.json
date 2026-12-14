@@ -3,7 +3,7 @@
     "Author": "Reika",
     "Name": "ReiTV",
     "InternalName": "ReiTV",
-    "AssemblyVersion": "0.1.8.0",
+    "AssemblyVersion": "0.1.9.0",
     "Punchline": "游戏内观看点播与直播，输入 /reitv 打开。",
     "Description": "支持合集搜索、选源选集、MP4、HLS 和直播列表。独立进程解码，画面显示在游戏窗口内。适用于 Windows x64，需 .NET 10 运行时。请自备有权使用的片源。",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "ReiTV"
     ],
     "RepoUrl": "https://github.com/re1kira/ReiTV",
-    "Changelog": "新增最近 10 条观看历史。点各页面的时钟或输入 /reitv history 即可续播。播放失败不计入历史，支持单条删除和清空。",
-    "LastUpdate": 1797273831,
+    "Changelog": "修复反复缩放后顶栏无法恢复的问题。所有模式取消悬浮框，按钮固定在进度条下方。播放时静置 3 秒，上下栏连同黑白底板和边框一起收起，保留进度条，画面大小和位置不变。移动鼠标即可唤回。优化换片时的资源释放，新增「订阅 → 设置 → 缓存管理」。",
+    "LastUpdate": 1797275735,
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.8/ReiTV.zip",
-    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.8/ReiTV.zip",
-    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.8/ReiTV.zip"
+    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.9/ReiTV.zip",
+    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.9/ReiTV.zip",
+    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.9/ReiTV.zip"
   }
 ]
