@@ -2,7 +2,7 @@
 
 在《最终幻想 XIV》的 Dalamud 窗口内播放点播和直播视频。支持普通窗口、迷你窗口和亮暗主题。视频解码由独立的 ReiTV.Host 进程完成。
 
-**0.1.6 · Windows x64 · Dalamud API 15 · 公开预览版**
+**0.1.7 · Windows x64 · Dalamud API 15 · 公开预览版**
 
 ## 安装
 
@@ -19,8 +19,9 @@ https://raw.githubusercontent.com/re1kira/ReiTV/main/pluginmaster.json
 ## 使用
 
 - 输入 `/reitv` 打开或恢复窗口。输入 `/reitv stop` 关闭窗口并退出播放服务。
-- 在「订阅」中输入本地路径或 HTTP(S) 地址。支持单仓 TVBox JSON、常见 CMS JSON/XML、M3U、Genre/TXT 和本地 MP4。可用「直接播放」打开 MP4 或 HLS，已导入订阅时该入口在「…」中。
+- 在「订阅」中点击「本地文件」选择并导入 JSON、M3U、M3U8 或 TXT 列表。窄窗口中按钮显示为「文件」。也可直接输入本地路径或 HTTP(S) 地址。支持单仓 TVBox JSON、常见 CMS JSON/XML、M3U、Genre/TXT 和本地 MP4。可用「直接播放」打开 MP4 或 HLS，已导入订阅时该入口在「…」中。
 - 导入后，在订阅页直接输入片名并按回车。可边搜索边选片，在选集页切换来源、线路和集数。选集后首帧等待上限为 20 秒，失败后可重试或返回。
+- 播放时点左上角的「订阅」或「影片」打开右侧抽屉。影片采用单列文字列表，悬停可查看完整片名和附加信息。点击下一集右边的圆弧箭头可重新加载本集。亮暗主题共用同一套控件，迷你窗口悬停时显示控制栏。
 - 首次使用建议用本地 MP4 验证播放。若服务无法启动，请检查 .NET 10 x64 运行时和安装目录中的 `host` 文件夹。下载和更新均需能访问 GitHub Raw 和 Releases。
 
 ## 内容与隐私
@@ -42,5 +43,7 @@ https://raw.githubusercontent.com/re1kira/ReiTV/main/pluginmaster.json
 以下为离线绘制的示例画面。
 
 ![亮色标准窗口](preview/light.png)
+
+![影片列表](preview/movies.png)
 
 ![暗色迷你窗口](preview/mini.png)

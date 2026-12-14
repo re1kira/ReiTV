@@ -3,7 +3,7 @@
     "Author": "Reika",
     "Name": "ReiTV",
     "InternalName": "ReiTV",
-    "AssemblyVersion": "0.1.6.0",
+    "AssemblyVersion": "0.1.7.0",
     "Punchline": "游戏内观看点播与直播，输入 /reitv 打开。",
     "Description": "支持合集搜索、选源选集、MP4、HLS 和直播列表。独立进程解码，画面显示在游戏窗口内。适用于 Windows x64，需 .NET 10 运行时。请自备有权使用的片源。",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "ReiTV"
     ],
     "RepoUrl": "https://github.com/re1kira/ReiTV",
-    "Changelog": "修复亮色模式下列表黑底，等待画面和播放失败时使用浅色背景。成人内容关闭时，按来源、影片分类、标签和标题过滤混合内容，覆盖合集、单站、选集和直播。",
-    "LastUpdate": 1797262604,
+    "Changelog": "修复迷你窗口按住按钮时底栏消失、暂停等点击失效的问题。亮暗主题共用控件，影片抽屉改为单列文字列表，保留订阅和影片切页、重新加载及迷你悬浮栏。订阅页新增「本地文件」按钮。",
+    "LastUpdate": 1797273097,
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.6/ReiTV.zip",
-    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.6/ReiTV.zip",
-    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.6/ReiTV.zip"
+    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.7/ReiTV.zip",
+    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.7/ReiTV.zip",
+    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.7/ReiTV.zip"
   }
 ]
