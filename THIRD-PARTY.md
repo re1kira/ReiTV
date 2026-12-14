@@ -1,0 +1,11 @@
+# ReiTV 0.1.5 · Third-party notices
+
+ReiTV is an independent third-party plugin by Reika. Dalamud and the .NET runtime are supplied separately. This package is not affiliated with or endorsed by VideoLAN, Square Enix or the Dalamud project.
+
+## VideoLAN components
+
+- [LibVLCSharp 3.10.2](https://www.nuget.org/packages/LibVLCSharp/3.10.2) by VideoLAN and contributors. GNU LGPL v2.1 or later. The unmodified .NET 10 assembly is loaded dynamically by ReiTV.Host. [Source at the NuGet commit](https://github.com/videolan/libvlcsharp/tree/3082c09ca955131c705fc4767fde03e9c4a14999) · [Source archive](https://github.com/re1kira/ReiTV/releases/download/v0.1.5/LibVLCSharp-3.10.2-source.zip).
+- [VideoLAN.LibVLC.Windows 3.0.24](https://www.nuget.org/packages/VideoLAN.LibVLC.Windows/3.0.24) by VideoLAN and contributors. The NuGet package declares GNU LGPL v2.1 or later. The plugin dynamically loads the unmodified Windows x64 libVLC libraries and a subset of their modules. Individual modules and their dependencies retain their own licenses, including GPL-licensed components. The media libraries, plugins and HRTF data remain separate files. [VLC source archive](https://github.com/re1kira/ReiTV/releases/download/v0.1.5/vlc-3.0.24.tar.xz) · [Official source mirror](https://download.videolan.org/pub/videolan/vlc/3.0.24/) · [NuGet packaging](https://code.videolan.org/videolan/libvlc-nuget).
+- The VLC source archive includes authorship, copyright and licensing information, build scripts, module sources and the contrib/src recipes with upstream URLs, patches and checksums for external libraries, including FFmpeg. See [VideoLAN contrib sources](https://download.videolan.org/pub/videolan/contrib/) and [VLC build instructions](https://wiki.videolan.org/Win32Compile/).
+
+The installed licenses directory contains COPYING (GPL v2), COPYING.LIB (LGPL v2.1), LibVLCSharp-LICENSE.txt, AUTHORS and the SHA-256 inventory of the selected native package files. Libraries can be replaced with interface-compatible modified versions in host/ and host/libvlc/win-x64/. Nothing in this distribution restricts modification for personal use or reverse engineering for debugging such modifications as provided by the LGPL. These components are provided without warranty. All upstream copyrights and license terms remain in effect.
