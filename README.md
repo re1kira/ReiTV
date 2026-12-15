@@ -2,8 +2,6 @@
 
 在《最终幻想 XIV》的 Dalamud 窗口内播放点播和直播视频。支持普通窗口、迷你窗口和亮暗主题。视频解码由独立的 ReiTV.Host 进程完成。
 
-**0.1.10 · Windows x64 · Dalamud API 15 · 公开预览版**
-
 ## 安装
 
 1. 确保已安装 [Microsoft .NET 10 运行时（Windows x64）](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)。独立播放服务需要此运行时。
@@ -13,9 +11,6 @@
 ```text
 https://raw.githubusercontent.com/re1kira/ReiTV/main/pluginmaster.json
 ```
-
-这是第三方插件仓库。仅在信任发布者时添加。已有同名开发插件时，先停用旧版，避免同时加载。
-
 
 ## 发布与反馈
 
