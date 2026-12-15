@@ -50,7 +50,6 @@ ReiTV 按流转发视频，换片时释放上一段视频的缓冲和分片地�
 
 - [版本与校验值](https://github.com/re1kira/ReiTV/releases) · [第三方许可与源码](THIRD-PARTY.md)
 - [反馈问题](https://github.com/re1kira/ReiTV/issues) 时，请说明插件版本、Dalamud API 版本、操作步骤和报错。不要提交带签名的媒体地址、凭据或私人订阅。
-- 这是二进制发布仓库。已进行离线布局、独立播放服务及解码测试。尚未完成游戏内安装、更新和长时间播放验证。
 
 ## 界面预览
 
