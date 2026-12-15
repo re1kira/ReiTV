@@ -1,4 +1,4 @@
-# ReiTV 0.1.12 · Third-party notices
+# ReiTV 0.1.13 · Third-party notices
 
 ReiTV is an independent third-party plugin by Reika. Dalamud and the .NET runtime are supplied separately. This package is not affiliated with or endorsed by VideoLAN, Square Enix or the Dalamud project.
 
