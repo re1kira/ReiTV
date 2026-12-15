@@ -15,7 +15,7 @@
       "ReiTV"
     ],
     "RepoUrl": "https://github.com/re1kira/ReiTV",
-    "Changelog": "新增三套角色主题皮肤（美乐蒂 / 玉桂狗 / 库洛米），配备定制四边外框与非播放页半透明角色水印，支持一键循环或设置内直选。",
+    "Changelog": "新增三套主题皮肤及配套窗口边框，支持右上角一键切换或在设置内直选。",
     "LastUpdate": 1797361446,
     "AcceptsFeedback": false,
     "IsHide": false,
