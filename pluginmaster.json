@@ -3,9 +3,10 @@
     "Author": "Reika",
     "Name": "ReiTV",
     "InternalName": "ReiTV",
-    "AssemblyVersion": "0.1.11.0",
+    "AssemblyVersion": "0.1.12.0",
     "Punchline": "游戏内观看点播与直播，输入 /rtv 打开。",
-    "Description": "支持合集搜索、选源选集、MP4、HLS 和直播列表。独立进程解码，画面显示在游戏窗口内。适用于 Windows x64，需 .NET 10 运行时。请自备有权使用的片源。",
+    "Description": "超级机顶盒",
+    "IconUrl": "https://raw.githubusercontent.com/re1kira/ReiTV/main/icon.png",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -14,13 +15,13 @@
       "ReiTV"
     ],
     "RepoUrl": "https://github.com/re1kira/ReiTV",
-    "Changelog": "命令改为 /rtv；拆分订阅搜索与视频播放代理设置（播放默认直连，兼容 localhost 与 Fake-IP）；修复历史续播进度重置及收起态切分辨率窗口越界。",
-    "LastUpdate": 1797317490,
+    "Changelog": "新增老式机顶盒图标与小巧悬浮窗：点 × 暂停并缩入悬浮窗，左键点悬浮窗展开并继续播放，支持拖动与右键彻底关闭。",
+    "LastUpdate": 1797340404,
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.11/ReiTV.zip",
-    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.11/ReiTV.zip",
-    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.11/ReiTV.zip"
+    "DownloadLinkInstall": "https://github.com/re1kira/ReiTV/releases/download/v0.1.12/ReiTV.zip",
+    "DownloadLinkUpdate": "https://github.com/re1kira/ReiTV/releases/download/v0.1.12/ReiTV.zip",
+    "DownloadLinkTesting": "https://github.com/re1kira/ReiTV/releases/download/v0.1.12/ReiTV.zip"
   }
 ]
