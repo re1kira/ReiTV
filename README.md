@@ -2,7 +2,7 @@
 
 在《最终幻想 XIV》的 Dalamud 窗口内播放点播和直播视频。支持普通窗口、迷你窗口和亮暗主题。视频解码由独立的 ReiTV.Host 进程完成。
 
-**0.1.12 · Windows x64 · Dalamud API 15 · 公开预览版**
+**0.1.13 · Windows x64 · Dalamud API 15 · 公开预览版**
 
 ## 安装
 
